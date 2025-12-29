@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sohail Alakhdar</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+    <body>
+        <header>
+            <a href="#" class="logo">Sohail Alakhdar</a>
+            <nav class="navigation">
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <section class="main">
+            <div class="intro">
+                <h2>Hello, I'm Sohail<br /><span>Software Developer</span></h2>
+                <h3>
+                    I build secure, professional websites <br />
+                    tailored to your business needs.
+                </h3>
+                <a href="#projects" class="main-btn">View Projects</a>
+                <div class="social-icons">
+                    <a href="https://github.com/SohailAlakhdar" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/sohail-alakhdar-b74990333/"
+                        target="_blank"
+                    >
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="https://www.facebook.com/sohail.alakhdar.31"
+                        target="_blank"
+                    >
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/sohail.dev1?igsh=MTVvZ294NzlhdGRpbw%3D%3D&utm_source=qr"
+                        target="_blank"
+                    >
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Services Section -->
+        <section class="cards" id="services">
+            <h2 class="title">Services</h2>
+            <div class="card-container">
+                <div class="card">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>
+                        Building responsive and dynamic websites using modern
+                        technologies.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <h2 class="title">Projects</h2>
+            <div class="card-container">
+                <a
+                    href="https://github.com/SohailAlakhdar/Nest_app.git"
+                    class="project-link"
+                    target="_blank"
+                >
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img
+                                src="../images/E-commerce.jpg"
+                                alt="E-commerce Project"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <i class="fas fa-shopping-cart"></i>
+                            <h3>E-Commerce Website</h3>
+                            <p>
+                                Developed a full-featured e-commerce platform
+                                with secure payment integration.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+                <a
+                    href="https://github.com/SohailAlakhdar/Social-Media-App.git"
+                    class="project-link"
+                    target="_blank"
+                >
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img
+                                src="../images/social_Medai_App.jpg"
+                                alt="Social Media App"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <i class="fas fa-users"></i>
+                            <h3>Social Media App</h3>
+                            <p>
+                                Created a social media application with
+                                real-time chat and multimedia sharing features.
+                            </p>
+                            <div class="project-links"></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <h2 class="title">Contact Me</h2>
+
+            <div class="contact-info">
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:2001119793498">2001119793498</a>
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    <span
+                        id="email"
+                        style="cursor: pointer"
+                        onclick="copyEmail()"
+                    >
+                        sohailalakhdar1@gmail.com
+                    </span>
+                    <span
+                        id="copy-msg"
+                        style="color: #38bdf8; display: none; margin-left: 10px"
+                    >
+                        Copied!
+                    </span>
+                </p>
+
+                <script src="../js/index.js"></script>
+                <p>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <a href="https://wa.me/2001119793498"> 2001119793498 </a>
+                </p>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Sohail Alakhdar. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://github.com/SohailAlakhdar" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a
+                    href="https://www.linkedin.com/in/your-linkedin-username"
+                    target="_blank"
+                >
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a
+                    href="https://www.facebook.com/sohail.alakhdar.31"
+                    target="_blank"
+                >
+                    <i class="fab fa-facebook"></i>
+                </a>
+
+                <a
+                    href="https://www.instagram.com/sohail.dev1?igsh=MTVvZ294NzlhdGRpbw%3D%3D&utm_source=qr"
+                    target="_blank"
+                >
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </footer>
+    </body>
+</html>
+
+<!-- main,
+ About = experience, track nodejs, reactjs, university,
+        name, age, phone, email,
+Services = web development
+    ,
+ Projects = ecommerce website , social-media website
+ , ❌ Skills = nodejs, reactjs, html, css, javascript, nestjs
+ , Contact = phone , email, Ask Question,
+ . -->

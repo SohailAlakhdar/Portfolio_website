@@ -1,0 +1,396 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&family=Poppins&family=Montserrat&display=swap");
+
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1f2933;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+.navigation a {
+    margin-left: 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #374151;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Hover underline animation */
+.navigation a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #3b82f6;
+    transition: width 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #3b82f6;
+}
+
+.navigation a:hover::after {
+    width: 100%;
+}
+
+/* Main Section */
+.main {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 200px;
+    /* background image */
+    background: url("../images/Portoflio_Picture.jpg") no-repeat center center fixed;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-color: #555555;
+    background-color: rgba(0, 0, 0, 0.4); /* غامق قوي */
+    background-blend-mode: darken;
+    color: #ffffff;
+    gap: 40px;
+}
+
+/* Intro Text */
+.intro {
+    z-index: 2; /* ensures text is above background */
+}
+
+.intro h2 {
+    font-size: 1.4em;
+    font-weight: 500;
+    /* line-height: 1.2; */
+    color: #ffffff;
+}
+
+/* Software Developer */
+.intro h2 span {
+    display: inline-block;
+    margin-top: 10px;
+    color: #4087f9;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+.intro h3 {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    margin-top: 10px;
+    line-height: 1.6;
+    font-size: 2em;
+    font-weight: 500;
+}
+
+/* Main Button */
+.main-btn {
+    display: inline-block;
+    padding: 0.9375em 1.875em;
+    background: #3b82f6;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 8px;
+    box-shadow: 0 8px 15px rgba(59, 130, 246, 0.3);
+    margin-bottom: 20px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.main-btn:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.social-icons a {
+    color: #f7f9ff;
+    font-size: 1.6rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+    padding-right: 10px;
+}
+
+.social-icons a:hover {
+    color: #3b82f6;
+    transform: scale(1.2);
+}
+
+/* Services Section */
+#services {
+    padding: 60px 20px;
+    background-color: #f9fafc;
+    text-align: center;
+}
+
+#services .title {
+    font-size: 2.5rem;
+    color: #1e3a8a;
+    margin-bottom: 40px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card i {
+    font-size: 3rem;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+.card + .card {
+    margin-left: 30px;
+}
+
+/* Projects Section */
+#projects {
+    padding: 60px 20px;
+    background-color: #f0f4f8;
+    text-align: center;
+}
+
+#projects .title {
+    font-size: 2.5rem;
+    color: #1e3a8a;
+    margin-bottom: 40px;
+}
+
+/* Cards container */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+/* Link wrapper */
+.project-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+/* Project card */
+.project-card {
+    background-color: #ffffff;
+    width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+/* Image */
+.project-image {
+    position: relative;
+}
+
+.project-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+}
+
+.project-card:hover img {
+    filter: brightness(0.85);
+}
+
+/* Hover overlay text */
+.project-image::after {
+    content: "View on GitHub";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.project-card:hover .project-image::after {
+    opacity: 1;
+}
+
+/* Project Info */
+.project-info {
+    padding: 20px;
+}
+
+.project-info i {
+    font-size: 2rem;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.project-info h3 {
+    font-size: 1.4rem;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Disable inner links visually (optional safety) */
+.project-info a {
+    pointer-events: none;
+}
+
+.contact {
+    padding: 80px 20px;
+    background-color: #0f172a; /* dark background */
+    text-align: center;
+}
+
+.contact .title {
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+/* Contact Info */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    color: #cbd5e1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Icons */
+.contact-info i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+/* Icon Colors */
+.fa-phone {
+    color: #38bdf8;
+}
+
+.fa-envelope {
+    color: #facc15;
+}
+
+.fa-whatsapp {
+    color: #25d366;
+}
+
+/* Links */
+.contact-info a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #ffffff;
+}
+
+#email:hover {
+    color: #38bdf8;
+    text-decoration: underline;
+}
+#copy-msg {
+    font-size: 16px;
+    font-weight: normal;
+}
+/* Footer */
+.footer {
+    background-color: #0f172a; /* dark background */
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Footer text */
+.footer p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+/* Social icons container */
+.footer .social-icons {
+    display: flex;
+    justify-content: center;
+}
